@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Final Project HTML</title>
+</head>
+<body style="font-family: Arial;">
+	<h1>Final Project Siswa</h1>
+	<p>Silahkan edit halaman ini menjadi karya terbaikmu!</p>
+	
+	<h2>Nama:</h2>
+	<p>Moniq</p>
+	
+	<h2>Deskripsi Website:</h2>
+	<p>(Selamat pagi,siang,sore,malam teman teman 9B)</p> 
+	<p>(Ayo semakin rajin belajar biar nilai naik)</p>
+	<p>(Hormati guru-guru yang mengajar di kelas)</p>
+</body>
+</html>
